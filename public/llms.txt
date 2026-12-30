@@ -1,0 +1,34 @@
+# Youssef Ait Abbou — Développeur Full-Stack Junior
+
+> Portfolio de Youssef Ait Abbou, développeur Full-Stack Junior (Laravel, PHP, React) basé à Beni Mellal, Maroc. Il présente son profil, ses compétences, ses projets web et son CV.
+
+Le site est rédigé en français. Disponibilité immédiate, partout au Maroc, en présentiel, hybride ou à distance.
+
+## Sections principales
+
+- [Accueil](https://aitabbouyousssef.tech/#accueil): présentation et liens rapides
+- [Profil](https://aitabbouyousssef.tech/#profil): parcours, formations et expériences professionnelles
+- [Compétences](https://aitabbouyousssef.tech/#competences): front-end, back-end, bases de données, tests, IA, DevOps et conception
+- [Projets](https://aitabbouyousssef.tech/#projets): tous les projets, classés par importance
+- [CV](https://aitabbouyousssef.tech/#cv): consultation et téléchargement du CV
+- [Contact](https://aitabbouyousssef.tech/#contact): email, LinkedIn et GitHub
+
+## Projets
+
+- [BDE Events](https://aitabbouyousssef.tech/projets/PRJ-001): gestion des événements du Bureau Des Étudiants, API Laravel et SPA React
+- [Amane](https://aitabbouyousssef.tech/projets/PRJ-007): aide aux femmes victimes de violences, avec assistant IA sur le web et WhatsApp, 1er prix régional au hackathon CNDH 2026
+- [Reservy](https://aitabbouyousssef.tech/projets/PRJ-005): réservation et pré-commande pour cafés et restaurants
+- [LinkUp](https://aitabbouyousssef.tech/projets/PRJ-002): réseau social professionnel en Laravel
+- [ENAA Leave Management](https://aitabbouyousssef.tech/projets/PRJ-009): gestion des congés et absences
+- [Nabta](https://aitabbouyousssef.tech/projets/PRJ-008): guide botanique de la région Béni Mellal-Khénifra avec assistant IA
+- [Triomphe Conseil](https://aitabbouyousssef.tech/projets/PRJ-010): thème WordPress sur mesure pour un cabinet de conseil
+- [PeerSync](https://aitabbouyousssef.tech/projets/PRJ-004): entraide entre apprenants en PHP orienté objet
+- [GameVault](https://aitabbouyousssef.tech/projets/PRJ-003): boutique de jeux vidéo en JavaScript
+- [NutriFlow](https://aitabbouyousssef.tech/projets/PRJ-006): recherche et consultation de recettes
+- [Entraîneur animé EPS](https://aitabbouyousssef.tech/projets/PRJ-011): visualisation animée d'enchaînements gymniques
+
+## Optional
+
+- [CV au format PDF](https://aitabbouyousssef.tech/cv/CV_Youssef_Ait_Abbou_Dev_FullStack.pdf): CV Développeur Full-Stack Junior
+- [GitHub](https://github.com/AITABBOUyoussef): code source des projets
+- [LinkedIn](https://www.linkedin.com/in/youssef-ait-abbou): profil professionnel

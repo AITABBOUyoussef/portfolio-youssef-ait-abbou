@@ -1,0 +1,38 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Youssef Ait Abbou — Développeur Full-Stack Junior",
+    "identifier": "https://aitabbouyousssef.tech/",
+    "url": "https://aitabbouyousssef.tech/",
+    "description": "Portfolio de Youssef Ait Abbou, développeur Full-Stack Junior (Laravel, PHP, React) basé à Beni Mellal, Maroc : profil, compétences, projets web et CV.",
+    "documentationUrl": "https://aitabbouyousssef.tech/llms.txt",
+    "logoUrl": "https://aitabbouyousssef.tech/favicon.png"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:aitabbouyousssef.tech:site-guide",
+      "displayName": "Guide du portfolio (llms.txt)",
+      "description": "Résumé du portfolio avec les liens vers ses sections et vers chaque projet.",
+      "type": "application/vnd.llmstxt+markdown",
+      "url": "https://aitabbouyousssef.tech/llms.txt",
+      "representativeQueries": [
+        "Qui est Youssef Ait Abbou ?",
+        "Quels projets Youssef Ait Abbou a-t-il réalisés ?",
+        "What are Youssef Ait Abbou's web development skills?"
+      ],
+      "tags": ["portfolio", "full-stack", "laravel", "react"]
+    },
+    {
+      "identifier": "urn:air:aitabbouyousssef.tech:cv",
+      "displayName": "CV de Youssef Ait Abbou",
+      "description": "CV au format PDF ciblé sur un poste de développeur Full-Stack Junior.",
+      "type": "application/pdf",
+      "url": "https://aitabbouyousssef.tech/cv/CV_Youssef_Ait_Abbou_Dev_FullStack.pdf",
+      "representativeQueries": [
+        "Télécharger le CV de Youssef Ait Abbou",
+        "Resume of a junior full-stack developer in Beni Mellal"
+      ],
+      "tags": ["cv", "resume"]
+    }
+  ]
+}
