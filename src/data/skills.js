@@ -21,6 +21,8 @@ export const skillCategories = [
     skills: [
       "PHP",
       "Laravel",
+      "Node.js",
+      "Java",
       "Architecture MVC",
       "WordPress",
       "Conception et développement d'API REST",
@@ -29,7 +31,7 @@ export const skillCategories = [
   {
     id: "SKL-003",
     label: "Bases de données",
-    skills: ["MySQL"],
+    skills: ["PostgreSQL", "MySQL"],
   },
   {
     id: "SKL-004",
@@ -40,6 +42,9 @@ export const skillCategories = [
     id: "SKL-005",
     label: "IA & IA générative",
     skills: [
+      "WhatsApp Cloud API",
+      "API Gemini",
+      "API Groq (LLM & Whisper)",
       "n8n",
       "Prompt Engineering",
       "OpenAI API",
@@ -51,7 +56,14 @@ export const skillCategories = [
   {
     id: "SKL-006",
     label: "DevOps & Versioning",
-    skills: ["Git", "GitHub", "Docker", "GitHub Actions", "CI/CD"],
+    skills: [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Microsoft Azure Container Apps",
+      "GitHub Actions",
+      "CI/CD",
+    ],
   },
   {
     id: "SKL-007",

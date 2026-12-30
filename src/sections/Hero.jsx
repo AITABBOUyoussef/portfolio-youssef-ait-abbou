@@ -45,7 +45,7 @@ function Hero() {
         </p>
 
         <p className="mt-1 text-sm text-slate-400">
-          {withFallback(profile.opportunity)} — {withFallback(profile.location)}
+          {withFallback(profile.headline)} — {withFallback(profile.location)}
         </p>
 
         <p className="mt-6 text-slate-300 leading-relaxed">

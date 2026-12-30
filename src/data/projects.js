@@ -29,7 +29,7 @@ export const projects = [
     featured: true,
     status: "live",
     context:
-      "Digitaliser la gestion des événements parascolaires du Bureau Des Étudiants (BDE).",
+      "Digitaliser la gestion des événements parascolaires du Bureau Des Étudiants (BDE) de l'ENAA, avec une API Laravel et une application React.",
     problem:
       "Le BDE doit créer des événements à jauge limitée ; les étudiants doivent pouvoir réserver sans risque de surréservation.",
     solution:
@@ -59,7 +59,10 @@ export const projects = [
       "Développement du frontend React (SPA mobile-first, dashboards admin/étudiant, gestion des tickets)",
       "Intégration Axios/Sanctum pour l'authentification par token",
     ],
-    results: ["Application déployée avec démo en ligne fonctionnelle"],
+    results: [
+      "Développée pour l'ENAA et utilisée par le Bureau des Étudiants",
+      "Application déployée avec démo en ligne fonctionnelle",
+    ],
    coverImage: "/images/projects/bde-cover.png",
     // coverImage: null, // placeholder à intégrer — cf. NOTE ci-dessous
     // gallery: [],
@@ -423,9 +426,9 @@ export const projects = [
   "type": "ai",
   "featured": false,
   "status": "live",
-  "context": "1er prix r\u00e9gional \u2014 B\u00e9ni Mellal-Kh\u00e9nifra (Hackathon CNDH 2026). Solution web et mobile d\u2019innovation sociale pour aider les femmes et les filles au Maroc \u00e0 comprendre les violences, conna\u00eetre leurs droits et acc\u00e9der \u00e0 des services de soutien.",
+  "context": "1er prix r\u00e9gional \u2014 B\u00e9ni Mellal-Kh\u00e9nifra (Hackathon CNDH 2026). Amane (AMAN / Himaya) est une solution web et mobile d\u2019innovation sociale pour aider les femmes et les filles au Maroc \u00e0 comprendre les violences, conna\u00eetre leurs droits et acc\u00e9der \u00e0 des services de soutien.",
   "problem": "Les femmes et les filles confront\u00e9es aux violences ou au harc\u00e8lement ont besoin d\u2019informations accessibles sur leurs droits et d\u2019un accompagnement respectueux de leur vie priv\u00e9e.",
-  "solution": "Amane propose un espace de sensibilisation et d\u2019orientation multilingue, avec un guide juridique, une carte de signalements anonymes, un annuaire des services d\u2019accompagnement, un espace de solidarit\u00e9 et un assistant IA conversationnel disponible sur le web et directement sur WhatsApp. L\u2019architecture web associe Next.js et une API REST Laravel.",
+  "solution": "Amane propose un espace de sensibilisation et d\u2019orientation multilingue, avec un guide juridique, une carte de signalements anonymes, un annuaire des services d\u2019accompagnement, un espace de solidarit\u00e9 et un assistant IA conversationnel disponible sur le web et directement sur WhatsApp. L\u2019architecture associe Next.js et une API REST Laravel 12 avec PostgreSQL, conteneuris\u00e9e avec Docker et d\u00e9ploy\u00e9e sur Azure Container Apps.",
   "targetUsers": "Femmes et filles au Maroc, personnes cherchant des informations ou un accompagnement, \u00e9quipes de mod\u00e9ration",
   "features": [
     "Guide p\u00e9dagogique sur les formes de violence et les droits au Maroc",
@@ -434,6 +437,7 @@ export const projects = [
     "Espace communautaire anonyme de partage et de solidarit\u00e9",
     "Assistant IA conversationnel sur le web, avec sources et transcription vocale",
     "Assistant IA accessible aussi directement sur WhatsApp",
+    "Alerte SOS par SMS avec lien de localisation, depuis l\u2019application ou WhatsApp",
     "Documentation de preuves num\u00e9riques et interface d\u2019administration",
     "Interface multilingue : arabe, darija, amazigh, fran\u00e7ais et anglais"
   ],
@@ -443,16 +447,40 @@ export const projects = [
       "role": "Assistant conversationnel accessible par messagerie"
     },
     {
+      "name": "Laravel 12 / PHP",
+      "role": "API REST et logique m\u00e9tier"
+    },
+    {
+      "name": "PostgreSQL",
+      "role": "Base de donn\u00e9es"
+    },
+    {
+      "name": "Azure Container Apps",
+      "role": "D\u00e9ploiement du backend conteneuris\u00e9"
+    },
+    {
+      "name": "WhatsApp Cloud API",
+      "role": "Chatbot juridique et SOS"
+    },
+    {
+      "name": "Groq (LLM & Whisper)",
+      "role": "Assistant juridique et transcription vocale"
+    },
+    {
+      "name": "Docker / GitHub Actions",
+      "role": "Conteneurisation et CI/CD"
+    },
+    {
+      "name": "SMS SOS (TextBee)",
+      "role": "Alerte d\u2019urgence par SMS"
+    },
+    {
       "name": "Next.js",
       "role": "Frontend et routes serveur"
     },
     {
       "name": "React / TypeScript",
       "role": "Interface web"
-    },
-    {
-      "name": "Laravel 12 / PHP",
-      "role": "API REST et logique m\u00e9tier"
     },
     {
       "name": "Laravel Sanctum",
@@ -465,13 +493,13 @@ export const projects = [
     {
       "name": "Zod / Tailwind CSS",
       "role": "Validation et style"
-    },
-    {
-      "name": "IA g\u00e9n\u00e9rative",
-      "role": "Assistant conversationnel"
     }
   ],
   "personalContribution": [
+    "D\u00e9veloppement backend et IA de l\u2019API Laravel",
+    "Int\u00e9gration de l\u2019assistant juridique IA (prototype avec Gemini, puis Groq et Whisper) et du chatbot WhatsApp Cloud API",
+    "Mise en place de l\u2019alerte SOS par SMS, depuis l\u2019application et depuis WhatsApp",
+    "Conteneurisation Docker et d\u00e9ploiement continu sur Azure Container Apps avec GitHub Actions",
     "Impl\u00e9mentation des fonctionnalit\u00e9s communautaires (publications, commentaires, r\u00e9actions) et de leur mod\u00e9ration",
     "D\u00e9veloppement du d\u00e9p\u00f4t anonyme de preuves num\u00e9riques c\u00f4t\u00e9 API et interface",
     "Int\u00e9gration de l'administration et des services de statistiques",
@@ -586,7 +614,7 @@ export const projects = [
     "type": "web",
     "featured": false,
     "status": "in-progress",
-    "context": "Digitalisation de la gestion des demandes de cong\u00e9s et d'absences pour l'\u00c9cole Num\u00e9rique Ahmed El Hansali.",
+    "context": "Digitalisation de la gestion des demandes de cong\u00e9s et d'absences pour l'\u00c9cole Num\u00e9rique Ahmed Al Hansali.",
     "problem": "Centraliser les soldes et les demandes, avec un processus de validation adapt\u00e9 aux collaborateurs, managers et RH.",
     "solution": "API Laravel et portail SPA React s\u00e9par\u00e9s, structur\u00e9s autour de r\u00f4les, d'un workflow de validation et d'interfaces de suivi.",
     "targetUsers": "Collaborateurs, formateurs, managers et \u00e9quipe RH",

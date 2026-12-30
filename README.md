@@ -1,10 +1,16 @@
 # Portfolio — Youssef Ait Abbou
 
-Portfolio professionnel de Youssef Ait Abbou, Développeur Full-Stack Junior.
+Portfolio professionnel de Youssef Ait Abbou, Développeur Full-Stack & Backend (Laravel, PHP, React) à Béni Mellal, Maroc. En ligne : https://aitabbouyousssef.tech
 
 ## Stack
 
 React + Vite + Tailwind CSS + React Router DOM. Déploiement : Vercel.
+
+## Référencement (SEO / IA)
+
+- Métadonnées et données structurées : `index.html` ; titres par page : `src/utils/seo.js`.
+- Au build, `vite-plugin-prerender-meta.js` génère une page HTML par projet.
+- `public/llms.txt`, `public/sitemap.xml`, `public/.well-known/ard.json` et `public/robots.txt` sont écrits à la main : mettez à jour les trois premiers quand vous ajoutez un projet.
 
 ## Installation locale
 

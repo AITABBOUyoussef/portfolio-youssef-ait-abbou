@@ -5,7 +5,7 @@ Statut : VALIDATED
 **AC-001 — Identification du profil**
 Étant donné que le visiteur arrive sur la page d'accueil
 Quand la section principale est affichée
-Alors le nom (Youssef Ait Abbou), le métier (Développeur Full-Stack Junior) et le type d'opportunité recherchée sont visibles sans défilement
+Alors le nom (Youssef Ait Abbou), le métier (Développeur Full-Stack & Backend) et le type d'opportunité recherchée sont visibles sans défilement
 Et aucun contenu professionnel n'est inventé
 
 ## Navigation (FR-002)

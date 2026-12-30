@@ -9,12 +9,13 @@ Ce document ne contient que des contenus validés (fournis par Youssef ou extrai
 |---|---|---|---|
 | Nom | Ait Abbou | CV | Validé |
 | Prénom | Youssef | CV | Validé |
-| Métier / titre | Développeur Full-Stack Junior | CV + Utilisateur | Validé |
-| Opportunité recherchée | Poste de Développeur Full-Stack Junior | CV | Validé |
-| Ville | Beni Mellal | CV | Validé |
+| Métier / titre | Développeur Full-Stack & Backend | Utilisateur | Validé |
+| Opportunité recherchée | Poste de Développeur Full-Stack & Backend | Utilisateur | Validé |
+| Ville | Béni Mellal (Béni Mellal-Khénifra) | CV | Validé |
 | Mobilité | Tout le Maroc, ouvert au mode hybride et remote | Utilisateur | Validé |
 | Disponibilité | Immédiate | Utilisateur | Validé |
-| Proposition de valeur / bio | "Développeur Full-Stack Junior passionné par la conception d'applications web modernes et performantes. J'allie logique backend (Laravel, PHP) et interfaces dynamiques (React) pour transformer des idées en solutions concrètes." | Utilisateur | Validé |
+| Positionnement | Laravel, PHP, React, PostgreSQL, Docker, Azure Container Apps, intégration IA (WhatsApp Cloud API, Gemini, Groq) | Utilisateur | Validé |
+| Proposition de valeur / bio | Voir `src/data/profile.js` (`valueProposition`, `bio`) | Utilisateur | Validé |
 | Photo | Aucune — utiliser un avatar ou du texte | Utilisateur | Validé |
 | Téléphone | (+212) 6 24 83 41 13 | CV | Validé |
 | Email | aitabbouyoussef111@gmail.com | Utilisateur | Validé |
@@ -26,7 +27,7 @@ Ce document ne contient que des contenus validés (fournis par Youssef ou extrai
 |---|---|---|---|
 | Nom du fichier | CV_Youssef_Ait_Abbou_Dev_FullStack.pdf | Utilisateur | Validé |
 | Date de mise à jour | Septembre 2026 | Utilisateur | Validé |
-| Métier ciblé | Développeur Full-Stack Junior | CV | Validé |
+| Métier ciblé | Développeur Full-Stack & Backend | Utilisateur | Validé |
 
 ## LinkedIn
 
@@ -46,15 +47,16 @@ Ce document ne contient que des contenus validés (fournis par Youssef ou extrai
 
 | Formation | Établissement | Période | Compétences associées |
 |---|---|---|---|
-| Formation intensive Dév. Web Full-Stack | ENAA, Beni Mellal | Déc. 2025 – en cours | JavaScript (React), PHP (Laravel), SQL, Tailwind CSS |
-| Licence Fondamentale Économie et Gestion | USMS, Beni Mellal | 2021 – 2025 | Systèmes d'information, management stratégique, analyse |
-| DTS Électromécanique des Systèmes Automatisés | EMSTI | 2022 – 2024 | Esprit analytique, résolution de problèmes complexes |
+| Développement Digital (Web & Mobile) | ENAA – École Numérique Ahmed Al Hansali, Béni Mellal | Déc. 2025 – en cours | JavaScript (React), PHP (Laravel), SQL, Tailwind CSS |
+| Licence Fondamentale Économie et Gestion | USMS, Béni Mellal | 2021 – 2025 | Systèmes d'information, management stratégique, analyse |
+| TSESA — Technicien Spécialisé en Électromécanique des Systèmes Automatisés | EMSTI | 2022 – 2024 | Esprit analytique, résolution de problèmes complexes |
 | Baccalauréat Sciences Physiques | Lycée El Amriya | 2020 – 2021 | À compléter |
 
 ## Expériences professionnelles
 
 | Poste | Entreprise | Période | Missions |
 |---|---|---|---|
+| Stagiaire Développeur Backend PHP / Laravel | GMSOFT, Béni Mellal | Depuis sept. 2026 | Architecture MVC, base de données, API REST, documentation et tests PHPUnit |
 | Stagiaire Électromécanique & Automatisation | ONEE | Juillet 2024 | Tests haute tension (22 kV), configuration réseau (modems, AP), résolution de problèmes de connectivité |
 | Stagiaire Maintenance Industrielle | Groupe OCP | Juillet 2023 | Maintenance moteurs/alternateurs, contrôle qualité post-intervention, respect des normes de sécurité |
 

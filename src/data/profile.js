@@ -4,14 +4,16 @@
 export const profile = {
   firstName: "Youssef",
   lastName: "Ait Abbou",
-  jobTitle: "Développeur Full-Stack Junior",
-  opportunity: "Poste de Développeur Full-Stack Junior",
+  jobTitle: "Développeur Full-Stack & Backend",
+  opportunity: "Poste de Développeur Full-Stack & Backend",
+  headline:
+    "Laravel · PHP · React · PostgreSQL · Docker · Azure Container Apps · Intégration IA",
   valueProposition:
-    "Développeur Full-Stack Junior passionné par la conception d'applications web modernes et performantes. J'allie logique backend (Laravel, PHP) et interfaces dynamiques (React) pour transformer des idées en solutions concrètes.",
-  bio: "Double compétence atypique : Licence en Économie et Gestion et diplôme de Technicien Spécialisé en Électromécanique, renforcés par une formation intensive en Développement Web Full-Stack.",
+    "Je conçois des backends Laravel / PHP et des interfaces React, je les conteneurise avec Docker et Azure Container Apps, et j'intègre l'IA (WhatsApp Cloud API, Gemini, Groq) dans des produits concrets, comme Amane, 1er prix régional au hackathon CNDH.",
+  bio: "Développeur Full-Stack & Backend basé à Béni Mellal, formé au Développement Digital (Web & Mobile) à l'ENAA – École Numérique Ahmed Al Hansali. Double compétence atypique : Licence en Économie et Gestion et diplôme TSESA (Technicien Spécialisé en Électromécanique des Systèmes Automatisés).",
   email: "aitabbouyoussef111@gmail.com",
   phone: "+212 6 24 83 41 13",
-  location: "Beni Mellal, Maroc",
+  location: "Béni Mellal, Maroc",
   mobility: "Tout le Maroc, ouvert au mode hybride et remote",
   availability: "Immédiate",
   avatar:"/images/youssef.jpeg",
@@ -29,8 +31,8 @@ export const profile = {
 export const education = [
   {
     id: "EDU-001",
-    degree: "Formation Intensive Développement Web Full-Stack",
-    institution: "ENAA (École Numérique Ahmed El Hansali), Beni Mellal",
+    degree: "Développement Digital (Web & Mobile)",
+    institution: "ENAA – École Numérique Ahmed Al Hansali, Béni Mellal",
     period: "Déc. 2025 – en cours",
     details: "JavaScript (React), PHP (Laravel), SQL, Tailwind CSS",
     inProgress: true,
@@ -38,14 +40,14 @@ export const education = [
   {
     id: "EDU-002",
     degree: "Licence Fondamentale en Économie et Gestion",
-    institution: "USMS, Beni Mellal",
+    institution: "USMS, Béni Mellal",
     period: "2021 – 2025",
     details: "Systèmes d'information, management stratégique et analyse",
     inProgress: false,
   },
   {
     id: "EDU-003",
-    degree: "DTS Électromécanique des Systèmes Automatisés",
+    degree: "TSESA — Technicien Spécialisé en Électromécanique des Systèmes Automatisés",
     institution: "EMSTI",
     period: "2022 – 2024",
     details: "Esprit analytique et résolution de problèmes complexes",
@@ -62,6 +64,16 @@ export const education = [
 ];
 
 export const experiences = [
+  {
+    id: "EXP-003",
+    role: "Stagiaire Développeur Backend PHP / Laravel",
+    company: "GMSOFT, Béni Mellal",
+    period: "Depuis sept. 2026",
+    missions: [
+      "Développement backend Laravel : architecture MVC, conception de la base de données et API REST",
+      "Spécifications technico-fonctionnelles, documentation d'API (Postman) et tests unitaires PHPUnit",
+    ],
+  },
   {
     id: "EXP-001",
     role: "Stagiaire en Électromécanique & Automatisation",
