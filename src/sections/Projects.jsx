@@ -1,10 +1,16 @@
-import { projects } from "../data/projects.js";
+import { projects, projectOrder } from "../data/projects.js";
 import ProjectCard from "../components/ProjectCard.jsx";
+
+// Un projet absent de projectOrder est affiché à la fin
+const rank = (project) => {
+  const index = projectOrder.indexOf(project.id);
+  return index === -1 ? projectOrder.length : index;
+};
 
 function Projects() {
   // Le projet principal (featured) est affiché en premier (cf. AC-013)
   const orderedProjects = [...projects].sort(
-    (a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0)
+    (a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || rank(a) - rank(b)
   );
 
   return (

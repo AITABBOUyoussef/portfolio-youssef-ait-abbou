@@ -20,7 +20,8 @@ function CV() {
             Consulter mon CV
           </Button>
           <Button href={profile.cvUrl} variant="outline" download>
-            Télécharger ({profile.cvFileName})
+            Télécharger
+            <span className="hidden sm:inline">&nbsp;({profile.cvFileName})</span>
           </Button>
         </div>
       ) : (

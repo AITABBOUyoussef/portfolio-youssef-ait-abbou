@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { profile } from "../data/profile.js";
 
 const NAV_LINKS = [
@@ -19,23 +20,24 @@ function Navbar() {
         className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3"
         aria-label="Navigation principale"
       >
-        <a
-          href="#accueil"
+        <Link
+          to="/#accueil"
           className="font-semibold text-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
+          onClick={() => setIsOpen(false)}
         >
           {profile.firstName} {profile.lastName}
-        </a>
+        </Link>
 
         {/* Navigation desktop */}
         <ul className="hidden md:flex items-center gap-6">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
-              <a
-                href={link.href}
+              <Link
+                to={`/${link.href}`}
                 className="text-sm text-slate-300 hover:text-accent transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -43,7 +45,7 @@ function Navbar() {
         {/* Bouton menu mobile */}
         <button
           type="button"
-          className="md:hidden text-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded p-2"
+          className="md:hidden -mr-2 flex h-11 w-11 items-center justify-center text-xl text-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
           aria-expanded={isOpen}
           aria-controls="mobile-menu"
           aria-label={isOpen ? "Fermer le menu" : "Ouvrir le menu"}
@@ -58,13 +60,13 @@ function Navbar() {
         <ul id="mobile-menu" className="md:hidden flex flex-col gap-1 px-4 pb-4">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
-              <a
-                href={link.href}
-                className="block py-2 text-slate-200 hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
+              <Link
+                to={`/${link.href}`}
+                className="block py-3 text-slate-200 hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
                 onClick={() => setIsOpen(false)}
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

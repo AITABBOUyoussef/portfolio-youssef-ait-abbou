@@ -4,16 +4,23 @@ function Gallery({ images = [], altPrefix = "Capture d'écran" }) {
   const slots = images.length > 0 ? images : Array(3).fill(null);
 
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
       {slots.map((src, index) =>
         src ? (
-          <img
+          <a
             key={index}
-            src={src}
-            alt={`${altPrefix} ${index + 1}`}
-            loading="lazy"
-            className="h-32 w-full rounded-lg object-cover"
-          />
+            href={src}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          >
+            <img
+              src={src}
+              alt={`${altPrefix} ${index + 1}`}
+              loading="lazy"
+              className="h-auto w-full rounded-lg sm:h-32 sm:object-cover"
+            />
+          </a>
         ) : (
           <div
             key={index}

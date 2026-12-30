@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
+import ScrollManager from "./components/ScrollManager.jsx";
 import Hero from "./sections/Hero.jsx";
 import About from "./sections/About.jsx";
 import Skills from "./sections/Skills.jsx";
@@ -25,6 +26,7 @@ function App() {
   return (
     <>
       <Navbar />
+      <ScrollManager />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projets/:id" element={<ProjectDetail />} />

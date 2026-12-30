@@ -12,7 +12,7 @@ function Avatar() {
       <img
         src={profile.avatar}
         alt={`${profile.firstName ?? ""} ${profile.lastName ?? ""}`}
-        className="mx-auto mb-6 h-24 w-24 rounded-full object-cover ring-2 ring-accent/40"
+        className="mx-auto mb-6 h-36 w-36 rounded-full object-cover object-top ring-2 ring-accent/40"
       />
     );
   }

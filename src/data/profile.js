@@ -14,7 +14,7 @@ export const profile = {
   location: "Beni Mellal, Maroc",
   mobility: "Tout le Maroc, ouvert au mode hybride et remote",
   availability: "Immédiate",
-  avatar:"/images/youssef.jpg",
+  avatar:"/images/youssef.jpeg",
   linkedinUrl: "https://www.linkedin.com/in/youssef-ait-abbou",
   githubUrl: "https://github.com/AITABBOUyoussef",
   cvUrl: "/cv/CV_Youssef_Ait_Abbou_Dev_FullStack.pdf",

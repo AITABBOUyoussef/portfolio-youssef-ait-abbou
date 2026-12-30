@@ -38,7 +38,7 @@ function ProjectDetail() {
         ← Retour aux projets
       </Link>
 
-      <div className="mt-4 flex items-center gap-3">
+      <div className="mt-4 flex flex-wrap items-center gap-3">
         <h1 className="text-2xl md:text-3xl font-semibold text-slate-100">
           {withFallback(project.name)}
         </h1>
